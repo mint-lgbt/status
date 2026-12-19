@@ -1,7 +1,7 @@
 url: https://matrix.mint.lgbt:8448/_matrix/federation/v1/version
 status: up
 code: 200
-responseTime: 469
-lastUpdated: 2026-12-18T01:57:21.131Z
+responseTime: 233
+lastUpdated: 2026-12-19T01:52:26.396Z
 startTime: 2022-10-31T00:50:43.000Z
 generator: Upptime <https://github.com/upptime/upptime>
